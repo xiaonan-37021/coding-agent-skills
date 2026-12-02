@@ -29,7 +29,7 @@ git clone https://github.com/xiaonan-37021/coding-agent-skills.git "$env:USERPRO
 
 若已有 `~/.cursor/skills/`，先在其他目录克隆并逐项比较、合并，避免覆盖已有技能。不要直接覆盖整个用户目录。
 
-在 Cursor 的 User Rules 中追加 [全局调度规则](development-workflow/USER-RULES.txt)，保留原有规则。规则文件不会因克隆而自动写入 Cursor 设置。新建会话后核对技能是否被识别；也可直接点名技能。
+技能安装后，按 [Cursor 用户规则配置指南](CURSOR-SETUP.md) 在 `Customize → User → Rules → + New` 新建用户规则，正文使用 [全局调度规则](development-workflow/USER-RULES.txt)，保留已有规则。规则文件不会因克隆而自动写入 Cursor 设置。新建会话后分别核对规则是否进入上下文、技能是否被识别。
 
 ## 同步修改
 
