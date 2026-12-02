@@ -1,0 +1,29 @@
+# Credentials and machine-specific private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+credentials.json
+secrets.json
+
+# Runtime, dependencies and caches
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.metrics/
+target/
+coverage/
+*.log
+*.tmp
+*.bak
+
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
