@@ -11,6 +11,7 @@
 - `workflow-implement`：小步实施、及时反馈和验证。
 - `workflow-review`：分别检查需求符合程度与工程质量。
 - `workflow-handoff`：跨会话进度、证据和下一步交接。
+- `verification-before-completion`：在声明完成、修复或检查通过，以及提交或创建 PR 前，运行验证并核对输出，以实际证据支持结论。
 - `feature-integrity`：业务链路、数据模型、根因调查、边界及回归检查。
 - `professional-business-ui`：业务页面的信息层级、视觉设计、交互状态和实际界面验收。
 - `ub-mode`：用户显式调用的工程与质量工具流程。
@@ -60,3 +61,5 @@ git push origin main
 六阶段方法参考 [Matt Pocock skills](https://github.com/mattpocock/skills)，本地适配说明与 MIT 许可位于 [development-workflow](development-workflow/README.md) 和 [LICENSE](development-workflow/LICENSE)。上游源码参考快照未包含在此仓库中。
 
 `ub-mode` 参考 [Robert C. Martin 的 ub-mode](https://github.com/unclebob/ub-mode)，保留 [MIT 许可](ub-mode/LICENSE)。其余技能的参考来源见各自文件；本仓库不将第三方许可统一替换为其他许可。
+
+`verification-before-completion` 引入自 [obra/superpowers](https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion)，保留原始技能内容及 [MIT 许可](verification-before-completion/LICENSE)。
